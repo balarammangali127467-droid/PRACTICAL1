@@ -38,5 +38,20 @@ SUMMARY:Prim's Algorithm is a greedy algorithm used to find the Minimum Spanning
 
 CONCLUSION:Prim's Algorithm efficiently connects all vertices with minimum total edge weight and is useful for network and graph optimization problems.
 
+PRACTICAL 10:-)
+Summary: Kruskal’s Algorithm is used to find the Minimum Spanning Tree (MST) of a connected graph with minimum total cost.
+
+Conclusion: The algorithm selects the minimum-weight edges without forming cycles and produces an MST with minimum cost.
+
+PRACTICAL 11:-)
+Summary: The Floyd-Warshall Algorithm is used to find the shortest distance between every pair of vertices in a weighted graph.
+
+Conclusion: The algorithm updates the distance matrix by checking all possible intermediate vertices and gives the shortest paths between all vertices.
+
+PRACTICAL 12:-)
+Summary: The Travelling Salesman Problem finds the shortest route to visit all cities exactly once and return to the starting city.
+
+Conclusion: The algorithm checks different routes and selects the path with minimum travel cost.
+
 
 
